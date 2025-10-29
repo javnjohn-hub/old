@@ -1,0 +1,78 @@
+
+body {
+  margin: 0;
+}
+
+header {
+  color: #fff;
+  background-image: url('bigJandlilQ.jpg');
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #051dee;
+  height: 50px;
+}
+
+nav a {
+  width: 100%;
+  height: 50px;
+  line-height: 50px;
+  text-decoration: none;
+  text-align: center;
+  color: white;
+  align-self: center;
+}
+
+nav a:hover {
+  color: #004ff8;
+  background-color: white;
+}
+
+#banner-text {
+  font-size: 100px;
+  text-shadow: 2px 2px black;
+  text-align: center;
+}
+
+#Javyn {
+  display: flex;
+  margin-right: auto;
+  margin-left: auto;
+  margin-bottom: 50px;
+  max-width: 70%;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+#Javyn-image{
+  display: block;
+  margin: auto;
+  border-radius: 10px;
+}
+
+div {
+  border: 2px solid #07abf7;
+  background-color: #0429ce;
+  padding: 10px;
+}
+
+footer {
+  height: 50px;
+  background-color: #0447ff;
+}
+
+footer a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
